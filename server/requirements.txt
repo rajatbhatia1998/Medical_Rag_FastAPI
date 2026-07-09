@@ -1,0 +1,26 @@
+dotenv
+langgraph
+langchain
+langchain_core
+langchain-groq
+langchain_text_splitters
+langchain_community
+langchain_openai
+langchain_chroma
+
+
+#UI 
+streamlit
+
+#pdf handler
+pypdf
+python-multipart
+
+# logging
+loguru
+
+
+#backend dev
+uvicorn[standard]
+fastapi
+requests

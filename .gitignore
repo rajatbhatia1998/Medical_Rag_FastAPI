@@ -1,0 +1,47 @@
+# Python virtual environment
+.venv/
+
+# Byte-compiled / optimized / DLL files
+server/__pycache__/
+*.py[cod]
+*$py.class
+server/medical_chroma_db/
+server/medical_chroma_db/*.sqlite3
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Environment variables and secrets
+.env
+.env.*
+*.env
+server/.env
+
+# IDE/editor settings
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln
+*.swp
+
+# Logs and databases
+*.log
+*.sqlite3
+*.db
+*.sqlite
+
+# Streamlit and other local artifacts
+.streamlit/
+
+# MacOS
+.DS_Store
+
+# Local config
+local_settings.py
+
+# Ignore everything else unless explicitly added
+# (use git add -f for files that must be tracked despite patterns)
